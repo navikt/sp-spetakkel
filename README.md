@@ -1,6 +1,8 @@
-# Spetakkel [![Actions Status](https://github.com/navikt/helse-spetakkel/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/helse-spetakkel/actions)
+# Spetakkel [![Actions Status](https://github.com/navikt/sp-spetakkel/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/sp-spetakkel/actions)
 
 Lager metrikker fra hendelsene på rapiden og gjør dem tilgjengelige for Prometheus.
+
+Imaget heter `sp-spetakkel` som repoet, men Nais-applikasjonen heter av historiske grunner `spetakkel` og ikke `sp-spetakkel`.
 
 ## Hva appen gjør
 
